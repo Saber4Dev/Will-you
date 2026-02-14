@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="chocolate.css">
+</head>
+<body>
+    <div id="preloader">
+        <img src="loader.gif" alt="Loading...">
+    </div>
+    <div id="chocolate_rains"></div>
+    <div class="container" id="question-container">
+        <h1>Will you be my Valentine?</h1>
+        <div class="buttons">
+            <button class="yes-button" onclick="handleYesClick()">Yes</button>
+            <button class="no-button" onclick="handleNoClick()">No</button>
+        </div>
+        <div class="gif_container">
+            <img id="main-image" src="https://media.giphy.com/media/cfBYwB3HsrRMI2WlNe/giphy.gif" alt="Cute GIF">
+        </div>
+    </div>
+    
+    <div class="container hidden" id="yes-container">
+        <h1 class="header_text">Knew you would say yes!</h1>
+        <div class="gif_container">
+            <img src="https://media.giphy.com/media/1UbpAe9R8TE4KoZZtJ/giphy.gif" alt="Happy GIF">
+        </div>
+    </div>
+    <audio id="bg-music" src="background.mp3" loop autoplay></audio>
+    <script src="script.js"></script>
+</body>
+</html>
